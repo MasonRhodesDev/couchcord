@@ -109,6 +109,19 @@ sudo dnf copr enable solaris765/couchcord
 sudo dnf install couchcord
 ```
 
+**Nix**: the repo is a flake (x86_64-linux and aarch64-linux).
+
+```sh
+nix build github:MasonRhodesDev/couchcord
+nix profile install github:MasonRhodesDev/couchcord
+```
+
+A flake consumer can take `couchcord` as an input and use
+`inputs.couchcord.packages.${system}.default` or `overlays.default`. The
+package ships the `couchcordd` user unit under `lib/systemd/user`, so on
+NixOS add it to `systemd.packages`. `nix develop` gives the build toolchain
+and `nix flake check` builds the package and runs the test suite.
+
 Then follow the one-time steps in [`docs/SETUP.md`](docs/SETUP.md) (`input`
 group, config, Steam Input layer, `systemctl --user enable --now couchcordd`).
 
