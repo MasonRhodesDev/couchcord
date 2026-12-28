@@ -7,7 +7,7 @@
 # `makepkg --printsrcinfo > .SRCINFO` on every change).
 
 pkgname=couchcord
-pkgver=0.1.0
+pkgver=0.2.0
 pkgrel=1
 pkgdesc="Controller-driven Discord voice control + activity overlay for gamescope game mode"
 arch=('x86_64')

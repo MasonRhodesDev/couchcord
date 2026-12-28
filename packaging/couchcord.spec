@@ -7,7 +7,7 @@
 %bcond_without check
 
 Name:           couchcord
-Version:        0.1.0
+Version:        0.2.0
 Release:        1%{?dist}
 Summary:        Controller-driven Discord overlay for gamescope sessions
 License:        MIT
@@ -90,6 +90,15 @@ fi
 %{_userunitdir}/couchcord-autostart-guard.service
 
 %changelog
+* Mon Dec 28 2026 Mason Rhodes <mrhodesdev@gmail.com> - 0.2.0-1
+- Find the flatpak and snap Discord clients as well as the native one.
+- Start before Discord, and reconnect by itself when Discord or the Steam
+  Input keyboard goes away and comes back.
+- Add game-mode-discord, an optional launcher that keeps one Discord login
+  per Steam account on a shared device, and an optional user unit that keeps
+  Discord's autostart entry pointed at it.
+- Update libraries with known security holes.
+
 * Thu Jul 02 2026 Mason Rhodes <mrhodesdev@gmail.com> - 0.1.0-1
 - Initial packaged release: couchcordd daemon, user unit, config example.
   Discord live-validation is still pending; the config schema may change.

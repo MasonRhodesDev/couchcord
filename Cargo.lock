@@ -139,7 +139,7 @@ dependencies = [
 
 [[package]]
 name = "cc-assets"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "async-trait",
  "cc-core",
@@ -150,7 +150,7 @@ dependencies = [
 
 [[package]]
 name = "cc-config"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "arc-swap",
  "cc-core",
@@ -160,7 +160,7 @@ dependencies = [
 
 [[package]]
 name = "cc-core"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "async-trait",
  "futures-core",
@@ -169,7 +169,7 @@ dependencies = [
 
 [[package]]
 name = "cc-discord"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "async-trait",
  "cc-core",
@@ -184,7 +184,7 @@ dependencies = [
 
 [[package]]
 name = "cc-input"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "cc-core",
  "evdev",
@@ -197,14 +197,14 @@ dependencies = [
 
 [[package]]
 name = "cc-menu"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "cc-core",
 ]
 
 [[package]]
 name = "cc-render"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "async-trait",
  "cc-core",
@@ -234,7 +234,7 @@ checksum = "3d7b894f5411737b7867f4827955924d7c254fc9f4d91a6aad6b097804b1018b"
 
 [[package]]
 name = "couchcordd"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "anyhow",
  "async-trait",
