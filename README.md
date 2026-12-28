@@ -86,8 +86,8 @@ modularity is mechanical, not aspirational.
 ## Install
 
 > **Caveat:** Discord live-validation is still pending (Phase 2 auth
-> round-trip) and the config schema may still change — treat 0.1.x as a
-> preview package.
+> round-trip) and the config schema may still change, so treat 0.2.x
+> as a preview package.
 
 **Arch** — from the [mason](https://github.com/MasonRhodesDev/arch-repo)
 pacman repo. Add to `/etc/pacman.conf`:
